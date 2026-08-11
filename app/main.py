@@ -28,7 +28,7 @@ def health() -> dict[str, str]:
 
 # Protected placeholder — real retrieval-backed chat lands Day 2. Kept here,
 # rather than in app/chat/, so JWT auth end-to-end is demoable today.
-# TODO (Day 2): move this into app/chat/router.py once retrieval exists.
+# TODO(Day2): move this into app/chat/router.py once retrieval exists.
 @app.post("/chat")
 def chat(message: str = "Hello", current_user: UserOut = Depends(get_current_user)) -> dict[str, str]:
     return {

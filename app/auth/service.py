@@ -32,7 +32,7 @@ def _hash(password: str) -> str:
     return password_hash.hash(password)
 
 
-# TODO (optional): swap this in-memory dict for a real store (SQLite/Postgres
+# TODO(optional): swap this in-memory dict for a real store (SQLite/Postgres
 #   via SQLModel, or MongoDB via Motor/PyMongo) — only get_user/authenticate_user
 #   below need to change; JWT issuance and RBAC logic are unaffected.
 # Dummy user database (ported from the ds-rpc-01 starter's `main.py`, now
